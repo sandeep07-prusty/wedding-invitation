@@ -86,7 +86,7 @@
 
 
   /* ---------- COUNTDOWN (10:00 AM IST, 6 DEC 2026) ---------- */
-  const weddingDate = new Date('2026-12-06T10:00:00+05:30').getTime();
+  const weddingDate = new Date('2026-12-06T13:00:00+05:30').getTime();
   const fields = {
     days: document.getElementById('days'),
     hours: document.getElementById('hours'),
